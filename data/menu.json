@@ -1,0 +1,858 @@
+[
+  {
+    "id": "coffee",
+    "name": {
+      "en": "Coffee",
+      "th": "กาแฟ",
+      "ru": "Кофе"
+    },
+    "items": [
+      {
+        "id": "espresso",
+        "name": {
+          "en": "Espresso",
+          "th": "เอสเปรสโซ",
+          "ru": "Эспрессо"
+        },
+        "prices": {
+          "hot": 50,
+          "iced": 70,
+          "frappe": 75
+        }
+      },
+      {
+        "id": "americano",
+        "name": {
+          "en": "Caffè Americano",
+          "th": "อเมริกาโน",
+          "ru": "Американо"
+        },
+        "prices": {
+          "hot": 55,
+          "iced": 60
+        }
+      },
+      {
+        "id": "cappuccino",
+        "name": {
+          "en": "Cappuccino",
+          "th": "คาปูชิโน",
+          "ru": "Капучино"
+        },
+        "prices": {
+          "hot": 65,
+          "iced": 70,
+          "frappe": 75
+        }
+      },
+      {
+        "id": "latte",
+        "name": {
+          "en": "Caffè Latte",
+          "th": "คาเฟ่ลาเต้",
+          "ru": "Латте"
+        },
+        "prices": {
+          "hot": 65,
+          "iced": 70,
+          "frappe": 75
+        }
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "name": {
+      "en": "Tea",
+      "th": "ชา",
+      "ru": "Чай"
+    },
+    "items": [
+      {
+        "id": "tea",
+        "name": {
+          "en": "Tea",
+          "th": "ชา",
+          "ru": "Чай"
+        },
+        "prices": {
+          "hot": 50
+        }
+      },
+      {
+        "id": "lemon-tea",
+        "name": {
+          "en": "Lemon Tea",
+          "th": "ชามะนาว",
+          "ru": "Чай с лимоном"
+        },
+        "prices": {
+          "hot": 40,
+          "iced": 55
+        }
+      },
+      {
+        "id": "green-tea",
+        "name": {
+          "en": "Green Tea with Milk",
+          "th": "ชาเขียวใส่นม",
+          "ru": "Зелёный чай с молоком"
+        },
+        "prices": {
+          "iced": 65,
+          "frappe": 70
+        }
+      },
+      {
+        "id": "thai-tea",
+        "name": {
+          "en": "Thai Tea with Milk",
+          "th": "ชาไทยใส่นม",
+          "ru": "Тайский чай с молоком"
+        },
+        "prices": {
+          "iced": 65,
+          "frappe": 70
+        }
+      }
+    ]
+  },
+  {
+    "id": "soda",
+    "name": {
+      "en": "Italian Soda",
+      "th": "อิตาเลียนโซดา",
+      "ru": "Итальянская содовая"
+    },
+    "items": [
+      {
+        "id": "kiwi",
+        "name": {
+          "en": "Kiwi",
+          "th": "กีวี",
+          "ru": "Киви"
+        },
+        "prices": {
+          "single": 65
+        }
+      },
+      {
+        "id": "lemon",
+        "name": {
+          "en": "Lemon",
+          "th": "เลมอน",
+          "ru": "Лимон"
+        },
+        "prices": {
+          "single": 65
+        }
+      },
+      {
+        "id": "lychee",
+        "name": {
+          "en": "Lychee",
+          "th": "ลิ้นจี่",
+          "ru": "Личи"
+        },
+        "prices": {
+          "single": 65
+        }
+      },
+      {
+        "id": "passion",
+        "name": {
+          "en": "Passion Fruit",
+          "th": "เสาวรส",
+          "ru": "Маракуйя"
+        },
+        "prices": {
+          "single": 65
+        }
+      }
+    ]
+  },
+  {
+    "id": "soft",
+    "name": {
+      "en": "Soft Drinks",
+      "th": "เครื่องดื่มทั่วไป",
+      "ru": "Безалкогольные напитки"
+    },
+    "items": [
+      {
+        "id": "coke",
+        "name": {
+          "en": "Coca-Cola",
+          "th": "โค้ก",
+          "ru": "Coca-Cola"
+        },
+        "prices": {
+          "single": 30
+        }
+      },
+      {
+        "id": "zero",
+        "name": {
+          "en": "Cola Zero",
+          "th": "โค้กซีโร่",
+          "ru": "Cola Zero"
+        },
+        "prices": {
+          "single": 30
+        }
+      },
+      {
+        "id": "sprite",
+        "name": {
+          "en": "Sprite",
+          "th": "สไปรท์",
+          "ru": "Sprite"
+        },
+        "prices": {
+          "single": 30
+        }
+      },
+      {
+        "id": "soda-water",
+        "name": {
+          "en": "Soda Water",
+          "th": "น้ำโซดา",
+          "ru": "Содовая вода"
+        },
+        "prices": {
+          "single": 30
+        }
+      },
+      {
+        "id": "water",
+        "name": {
+          "en": "Water",
+          "th": "น้ำเปล่า",
+          "ru": "Вода"
+        },
+        "prices": {
+          "single": 20
+        }
+      },
+      {
+        "id": "schweppes",
+        "name": {
+          "en": "Schweppes",
+          "th": "ชเวปส์",
+          "ru": "Schweppes"
+        },
+        "prices": {
+          "single": 35
+        }
+      }
+    ]
+  },
+  {
+    "id": "breakfast",
+    "name": {
+      "en": "Breakfast",
+      "th": "อาหารเช้า",
+      "ru": "Завтраки"
+    },
+    "items": [
+      {
+        "id": "set1",
+        "name": {
+          "en": "Set 1",
+          "th": "ชุดที่ 1",
+          "ru": "Сет 1"
+        },
+        "prices": {
+          "single": 89
+        },
+        "description": {
+          "en": "2 eggs, bacon, tomato, 2 slices of toast, butter, strawberry jelly.",
+          "th": "ไข่ 2 ฟอง เบคอน มะเขือเทศ ขนมปังปิ้ง 2 แผ่น เนย แยมสตรอว์เบอร์รี",
+          "ru": "2 яйца, бекон, помидор, 2 тоста, сливочное масло, клубничный джем."
+        },
+        "original": "Set 1"
+      },
+      {
+        "id": "set2",
+        "name": {
+          "en": "Set 2",
+          "th": "ชุดที่ 2",
+          "ru": "Сет 2"
+        },
+        "prices": {
+          "single": 109
+        },
+        "description": {
+          "en": "2 eggs, ham, cheese, tomato, 2 slices of toast, butter, strawberry jelly.",
+          "th": "ไข่ 2 ฟอง แฮม ชีส มะเขือเทศ ขนมปังปิ้ง 2 แผ่น เนย แยมสตรอว์เบอร์รี",
+          "ru": "2 яйца, ветчина, сыр, помидор, 2 тоста, сливочное масло, клубничный джем."
+        }
+      },
+      {
+        "id": "set3",
+        "name": {
+          "en": "Set 3",
+          "th": "ชุดที่ 3",
+          "ru": "Сет 3"
+        },
+        "prices": {
+          "single": 129
+        },
+        "description": {
+          "en": "2 eggs, ham, cheese, bacon, tomato, 2 slices of toast, butter, strawberry jelly.",
+          "th": "ไข่ 2 ฟอง แฮม ชีส เบคอน มะเขือเทศ ขนมปังปิ้ง 2 แผ่น เนย แยมสตรอว์เบอร์รี",
+          "ru": "2 яйца, ветчина, сыр, бекон, помидор, 2 тоста, сливочное масло, клубничный джем."
+        }
+      },
+      {
+        "id": "set4",
+        "name": {
+          "en": "Set 4",
+          "th": "ชุดที่ 4",
+          "ru": "Сет 4"
+        },
+        "prices": {
+          "single": 125
+        },
+        "description": {
+          "en": "See the original menu photo. Please ask staff for the exact ingredients.",
+          "th": "ดูภาพจากเมนูจริง กรุณาสอบถามพนักงานเกี่ยวกับส่วนประกอบ",
+          "ru": "См. фотографию из оригинального меню. Точный состав уточняйте у персонала."
+        },
+        "image": "breakfast.webp"
+      }
+    ],
+    "note": {
+      "en": "Sets 1–3: scrambled eggs on request, +฿20.",
+      "th": "ชุด 1–3: เปลี่ยนเป็นไข่คนได้ เพิ่ม 20 บาท",
+      "ru": "Сеты 1–3: замена на скрэмбл по запросу, +20 ฿."
+    },
+    "image": "breakfast.webp"
+  },
+  {
+    "id": "sandwich",
+    "name": {
+      "en": "Sandwiches & Baguettes",
+      "th": "แซนด์วิชและบาแกตต์",
+      "ru": "Сэндвичи и багеты"
+    },
+    "items": [
+      {
+        "id": "sand-tuna",
+        "name": {
+          "en": "Tuna Avocado",
+          "th": "ทูน่าอะโวคาโด",
+          "ru": "Тунец и авокадо"
+        },
+        "prices": {
+          "sandwich": 99,
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-chicken",
+        "name": {
+          "en": "Chicken Avocado",
+          "th": "ไก่อะโวคาโด",
+          "ru": "Курица и авокадо"
+        },
+        "prices": {
+          "sandwich": 99,
+          "baguette": 120
+        },
+        "image": "sandwich.webp"
+      },
+      {
+        "id": "sand-club",
+        "name": {
+          "en": "Club Sandwich",
+          "th": "คลับแซนด์วิช",
+          "ru": "Клаб-сэндвич"
+        },
+        "prices": {
+          "sandwich": 120,
+          "baguette": 129
+        }
+      },
+      {
+        "id": "sand-blt",
+        "name": {
+          "en": "BLT (bacon, lettuce, tomato)",
+          "th": "บีแอลที (เบคอน ผักกาดหอม มะเขือเทศ)",
+          "ru": "BLT (бекон, салат, помидор)"
+        },
+        "prices": {
+          "sandwich": 95,
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-egg-bacon",
+        "name": {
+          "en": "Egg Bacon",
+          "th": "ไข่และเบคอน",
+          "ru": "Яйцо и бекон"
+        },
+        "prices": {
+          "sandwich": 95,
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-ham-gouda",
+        "name": {
+          "en": "Ham Cheese (Virginia Ham / Gouda)",
+          "th": "แฮมและชีส (เวอร์จิเนียแฮม / เกาดา)",
+          "ru": "Ветчина «Вирджиния» и гауда"
+        },
+        "prices": {
+          "sandwich": 120,
+          "baguette": 139
+        }
+      },
+      {
+        "id": "sand-ham-cheddar",
+        "name": {
+          "en": "Ham Cheese (Ham / Cheddar)",
+          "th": "แฮมและเชดดาร์ชีส",
+          "ru": "Ветчина и чеддер"
+        },
+        "prices": {
+          "sandwich": 95,
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-pesto",
+        "name": {
+          "en": "Chicken Pesto",
+          "th": "ไก่ซอสเพสโต",
+          "ru": "Курица с песто"
+        },
+        "prices": {
+          "sandwich": 99,
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-egg-salad",
+        "name": {
+          "en": "Egg Salad",
+          "th": "สลัดไข่",
+          "ru": "Яичный салат"
+        },
+        "prices": {
+          "baguette": 120
+        }
+      },
+      {
+        "id": "sand-chicken-cheese",
+        "name": {
+          "en": "Chicken Cheese",
+          "th": "ไก่และชีส",
+          "ru": "Курица и сыр"
+        },
+        "prices": {
+          "sandwich": 120,
+          "baguette": 129
+        }
+      },
+      {
+        "id": "sand-chicken-bacon",
+        "name": {
+          "en": "Chicken Cheese Bacon",
+          "th": "ไก่ ชีส และเบคอน",
+          "ru": "Курица, сыр и бекон"
+        },
+        "prices": {
+          "sandwich": 129,
+          "baguette": 139
+        }
+      },
+      {
+        "id": "sand-ham-pesto",
+        "name": {
+          "en": "Ham Pesto Sauce (Virginia Ham)",
+          "th": "เวอร์จิเนียแฮมซอสเพสโต",
+          "ru": "Ветчина «Вирджиния» с песто"
+        },
+        "prices": {
+          "sandwich": 125,
+          "baguette": 139
+        }
+      },
+      {
+        "id": "sand-salami",
+        "name": {
+          "en": "Salami / Bell Pepper / Pesto-naisse",
+          "th": "ซาลามี พริกหวาน และซอสเพสโตมายองเนส",
+          "ru": "Салями, сладкий перец и соус песто-майонез"
+        },
+        "prices": {
+          "sandwich": 125,
+          "baguette": 139
+        }
+      }
+    ],
+    "note": {
+      "en": "Choose white or whole wheat baguette. Sandwich bread is whole wheat.",
+      "th": "เลือกบาแกตต์ขาวหรือโฮลวีตได้ ขนมปังแซนด์วิชเป็นโฮลวีต",
+      "ru": "Багет на выбор: белый или цельнозерновой. Сэндвичи — на цельнозерновом хлебе."
+    },
+    "image": "sandwich.webp"
+  },
+  {
+    "id": "croissant",
+    "name": {
+      "en": "Croissants",
+      "th": "ครัวซองต์",
+      "ru": "Круассаны"
+    },
+    "items": [
+      {
+        "id": "cro-tuna",
+        "name": {
+          "en": "Tuna Avocado",
+          "th": "ทูน่าอะโวคาโด",
+          "ru": "Тунец и авокадо"
+        },
+        "prices": {
+          "single": 95
+        },
+        "image": "croissant.webp"
+      },
+      {
+        "id": "cro-chicken",
+        "name": {
+          "en": "Chicken Avocado",
+          "th": "ไก่อะโวคาโด",
+          "ru": "Курица и авокадо"
+        },
+        "prices": {
+          "single": 95
+        }
+      },
+      {
+        "id": "cro-blt",
+        "name": {
+          "en": "BLT (bacon, lettuce, tomato)",
+          "th": "บีแอลที (เบคอน ผักกาดหอม มะเขือเทศ)",
+          "ru": "BLT (бекон, салат, помидор)"
+        },
+        "prices": {
+          "single": 95
+        }
+      },
+      {
+        "id": "cro-egg-bacon",
+        "name": {
+          "en": "Egg Bacon",
+          "th": "ไข่และเบคอน",
+          "ru": "Яйцо и бекон"
+        },
+        "prices": {
+          "single": 85
+        }
+      },
+      {
+        "id": "cro-ham-gouda",
+        "name": {
+          "en": "Ham Cheese (Virginia Ham / Gouda)",
+          "th": "แฮมและชีส (เวอร์จิเนียแฮม / เกาดา)",
+          "ru": "Ветчина «Вирджиния» и гауда"
+        },
+        "prices": {
+          "single": 110
+        }
+      },
+      {
+        "id": "cro-chicken-cheese",
+        "name": {
+          "en": "Chicken Cheese",
+          "th": "ไก่และชีส",
+          "ru": "Курица и сыр"
+        },
+        "prices": {
+          "single": 95
+        }
+      },
+      {
+        "id": "cro-salami",
+        "name": {
+          "en": "Salami / Bell Pepper",
+          "th": "ซาลามีและพริกหวาน",
+          "ru": "Салями и сладкий перец"
+        },
+        "prices": {
+          "single": 110
+        }
+      }
+    ],
+    "image": "croissant.webp"
+  },
+  {
+    "id": "fruit",
+    "name": {
+      "en": "Fruit Bowl",
+      "th": "โบวล์ผลไม้",
+      "ru": "Фруктовый боул"
+    },
+    "items": [
+      {
+        "id": "fruit-bowl",
+        "name": {
+          "en": "Fruit Bowl with Greek Yogurt",
+          "th": "โบวล์ผลไม้กับกรีกโยเกิร์ต",
+          "ru": "Фруктовый боул с греческим йогуртом"
+        },
+        "prices": {
+          "single": 139
+        },
+        "description": {
+          "en": "Avocado, mango, papaya, banana, dragon fruit, granola.",
+          "th": "อะโวคาโด มะม่วง มะละกอ กล้วย แก้วมังกร กราโนลา",
+          "ru": "Авокадо, манго, папайя, банан, питахайя, гранола."
+        },
+        "image": "fruit.webp"
+      }
+    ],
+    "image": "fruit.webp"
+  },
+  {
+    "id": "special",
+    "name": {
+      "en": "Specials",
+      "th": "เมนูพิเศษ",
+      "ru": "Спецпредложения"
+    },
+    "items": [
+      {
+        "id": "toastie",
+        "name": {
+          "en": "XL Ham & Cheese Toastie",
+          "th": "แซนด์วิชปิ้งแฮมชีส XL",
+          "ru": "Большой горячий тост с ветчиной и сыром"
+        },
+        "prices": {
+          "single": 145
+        },
+        "image": "toastie.webp"
+      },
+      {
+        "id": "bratwurst",
+        "name": {
+          "en": "Baguette Bratwurst (Sausage)",
+          "th": "บาแกตต์ไส้กรอกบราทเวิร์สต์",
+          "ru": "Багет с колбаской братвурст"
+        },
+        "prices": {
+          "single": 109
+        },
+        "image": "bratwurst.webp"
+      }
+    ]
+  },
+  {
+    "id": "salads",
+    "name": {
+      "en": "Salads",
+      "th": "สลัด",
+      "ru": "Салаты"
+    },
+    "items": [
+      {
+        "id": "bbq-salad",
+        "name": {
+          "en": "BBQ Chicken Salad",
+          "th": "สลัดไก่บาร์บีคิว",
+          "ru": "Салат с курицей BBQ"
+        },
+        "prices": {
+          "single": 160
+        },
+        "description": {
+          "en": "BBQ chicken on crisp lettuce with avocado, cucumber and sweet tomatoes, finished with smoky dressing.",
+          "th": "ไก่บาร์บีคิว ผักกาดหอมกรอบ อะโวคาโด แตงกวา มะเขือเทศหวาน และน้ำสลัดกลิ่นรมควัน",
+          "ru": "Курица BBQ, хрустящий салат, авокадо, огурец, сладкие помидоры и заправка с дымным вкусом."
+        }
+      },
+      {
+        "id": "tuna-salad",
+        "name": {
+          "en": "Tuna Avocado Salad",
+          "th": "สลัดทูน่าอะโวคาโด",
+          "ru": "Салат с тунцом и авокадо"
+        },
+        "prices": {
+          "single": 170
+        },
+        "description": {
+          "en": "Shredded tuna on crisp lettuce with avocado, tomato and cucumber, topped with tangy dressing.",
+          "th": "ทูน่าฉีก ผักกาดหอมกรอบ อะโวคาโด มะเขือเทศ แตงกวา และน้ำสลัดรสเปรี้ยว",
+          "ru": "Тунец, хрустящий салат, авокадо, помидор, огурец и пикантная заправка с кислинкой."
+        },
+        "image": "tuna.webp"
+      },
+      {
+        "id": "caesar",
+        "name": {
+          "en": "Caesar Salad",
+          "th": "ซีซาร์สลัด",
+          "ru": "Салат «Цезарь»"
+        },
+        "prices": {
+          "single": 150
+        },
+        "description": {
+          "en": "Tender chicken, crisp lettuce, crunchy croutons and Parmesan, lightly finished with olive oil.",
+          "th": "ไก่นุ่ม ผักกาดหอมกรอบ ขนมปังกรอบ พาร์เมซานชีส และน้ำมันมะกอกเล็กน้อย",
+          "ru": "Нежная курица, хрустящий салат, сухарики, пармезан и немного оливкового масла."
+        }
+      }
+    ]
+  },
+  {
+    "id": "meals",
+    "name": {
+      "en": "Meals",
+      "th": "อาหารจานหลัก",
+      "ru": "Горячие блюда"
+    },
+    "items": [
+      {
+        "id": "goulash",
+        "name": {
+          "en": "Goulash",
+          "th": "กูลาช",
+          "ru": "Гуляш"
+        },
+        "prices": {
+          "single": 139
+        },
+        "image": "goulash.webp"
+      },
+      {
+        "id": "chili",
+        "name": {
+          "en": "Chili con Carne",
+          "th": "ชิลีคอนคาร์เน",
+          "ru": "Чили кон карне"
+        },
+        "prices": {
+          "single": 149
+        }
+      },
+      {
+        "id": "beef",
+        "name": {
+          "en": "Beef Stew",
+          "th": "สตูว์เนื้อวัว",
+          "ru": "Рагу из говядины"
+        },
+        "prices": {
+          "single": 149
+        }
+      }
+    ]
+  },
+  {
+    "id": "smoothies",
+    "name": {
+      "en": "Smoothies",
+      "th": "สมูทตี้",
+      "ru": "Смузи"
+    },
+    "items": [
+      {
+        "id": "mango",
+        "name": {
+          "en": "Mango",
+          "th": "มะม่วง",
+          "ru": "Манго"
+        },
+        "prices": {
+          "single": 75
+        },
+        "image": "smoothies.webp"
+      },
+      {
+        "id": "pineapple",
+        "name": {
+          "en": "Pineapple",
+          "th": "สับปะรด",
+          "ru": "Ананас"
+        },
+        "prices": {
+          "single": 75
+        }
+      },
+      {
+        "id": "berries",
+        "name": {
+          "en": "Mixed Berry",
+          "th": "มิกซ์เบอร์รี",
+          "ru": "Ягодный микс"
+        },
+        "prices": {
+          "single": 80
+        }
+      },
+      {
+        "id": "strawberry",
+        "name": {
+          "en": "Strawberry",
+          "th": "สตรอว์เบอร์รี",
+          "ru": "Клубника"
+        },
+        "prices": {
+          "single": 80
+        }
+      },
+      {
+        "id": "banana-avocado",
+        "name": {
+          "en": "Banana Avocado",
+          "th": "กล้วยอะโวคาโด",
+          "ru": "Банан и авокадо"
+        },
+        "prices": {
+          "single": 90
+        }
+      },
+      {
+        "id": "banana",
+        "name": {
+          "en": "Banana",
+          "th": "กล้วย",
+          "ru": "Банан"
+        },
+        "prices": {
+          "single": 70
+        }
+      },
+      {
+        "id": "avo-yog",
+        "name": {
+          "en": "Avocado Yoghurt",
+          "th": "อะโวคาโดโยเกิร์ต",
+          "ru": "Авокадо и йогурт"
+        },
+        "prices": {
+          "single": 80
+        }
+      },
+      {
+        "id": "avo-honey",
+        "name": {
+          "en": "Avocado Yoghurt Honey",
+          "th": "อะโวคาโด โยเกิร์ต น้ำผึ้ง",
+          "ru": "Авокадо, йогурт и мёд"
+        },
+        "prices": {
+          "single": 90
+        }
+      }
+    ],
+    "image": "smoothies.webp"
+  }
+]

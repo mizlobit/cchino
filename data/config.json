@@ -1,0 +1,55 @@
+{
+  "name": "CCHINO Coffee and Sandwiches",
+  "address": {
+    "en": "Bun Kanchana Alley, Jomtien, Pattaya, Chon Buri 20150, Thailand",
+    "th": "ซอยบุญกัญจนา จอมเทียน พัทยา ชลบุรี 20150 ประเทศไทย",
+    "ru": "Сой Бун Канчана, Джомтьен, Паттайя, Чонбури 20150, Таиланд"
+  },
+  "mapUrl": "https://maps.app.goo.gl/d54Jo6CcSjTdU9sJ6?g_st=ic",
+  "mapEmbedUrl": "https://maps.google.com/maps?q=Cchino%20Coffee%20and%20Sandwiches%2C%20Bun%20Kanchana%20Alley%2C%20Pattaya%2C%20Thailand&output=embed",
+  "phone": null,
+  "line": null,
+  "whatsapp": null,
+  "instagram": null,
+  "facebook": null,
+  "hours": {
+    "0": [],
+    "1": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "2": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "3": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "4": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "5": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ],
+    "6": [
+      [
+        "08:30",
+        "17:00"
+      ]
+    ]
+  },
+  "gallery": []
+}
