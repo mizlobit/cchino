@@ -747,7 +747,8 @@
           "en": "Tender chicken, crisp lettuce, crunchy croutons and Parmesan, lightly finished with olive oil.",
           "th": "ไก่นุ่ม ผักกาดหอมกรอบ ขนมปังกรอบ พาร์เมซานชีส และน้ำมันมะกอกเล็กน้อย",
           "ru": "Нежная курица, хрустящий салат, сухарики, пармезан и немного оливкового масла."
-        }
+        },
+        "image": "caesar.webp"
       }
     ]
   },
@@ -780,7 +781,8 @@
         },
         "prices": {
           "single": 149
-        }
+        },
+        "image": "chili.webp"
       },
       {
         "id": "beef",
@@ -791,7 +793,8 @@
         },
         "prices": {
           "single": 149
-        }
+        },
+        "image": "beef.webp"
       }
     ]
   },
@@ -824,7 +827,8 @@
         },
         "prices": {
           "single": 75
-        }
+        },
+        "image": "pineapple.webp"
       },
       {
         "id": "berries",
@@ -835,7 +839,8 @@
         },
         "prices": {
           "single": 80
-        }
+        },
+        "image": "berries.webp"
       },
       {
         "id": "strawberry",
@@ -846,7 +851,8 @@
         },
         "prices": {
           "single": 80
-        }
+        },
+        "image": "strawberry.webp"
       },
       {
         "id": "banana-avocado",
@@ -857,7 +863,8 @@
         },
         "prices": {
           "single": 90
-        }
+        },
+        "image": "banana-avocado.webp"
       },
       {
         "id": "banana",
@@ -868,7 +875,8 @@
         },
         "prices": {
           "single": 70
-        }
+        },
+        "image": "banana.webp"
       },
       {
         "id": "avo-yog",
@@ -879,7 +887,8 @@
         },
         "prices": {
           "single": 80
-        }
+        },
+        "image": "avo-yog.webp"
       },
       {
         "id": "avo-honey",
@@ -890,7 +899,8 @@
         },
         "prices": {
           "single": 90
-        }
+        },
+        "image": "avo-honey.webp"
       }
     ],
     "image": "smoothies.webp"
