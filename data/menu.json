@@ -497,7 +497,8 @@
         "prices": {
           "sandwich": 129,
           "baguette": 139
-        }
+        },
+        "image": "sand-chicken-bacon.webp"
       },
       {
         "id": "sand-ham-pesto",
@@ -509,7 +510,8 @@
         "prices": {
           "sandwich": 125,
           "baguette": 139
-        }
+        },
+        "image": "sand-ham-pesto.webp"
       },
       {
         "id": "sand-salami",
@@ -521,7 +523,8 @@
         "prices": {
           "sandwich": 125,
           "baguette": 139
-        }
+        },
+        "image": "sand-salami.webp"
       }
     ],
     "note": {
@@ -560,7 +563,8 @@
         },
         "prices": {
           "single": 95
-        }
+        },
+        "image": "cro-chicken.webp"
       },
       {
         "id": "cro-blt",
@@ -571,7 +575,8 @@
         },
         "prices": {
           "single": 95
-        }
+        },
+        "image": "cro-blt.webp"
       },
       {
         "id": "cro-egg-bacon",
@@ -582,7 +587,8 @@
         },
         "prices": {
           "single": 85
-        }
+        },
+        "image": "cro-egg-bacon.webp"
       },
       {
         "id": "cro-ham-gouda",
@@ -593,7 +599,8 @@
         },
         "prices": {
           "single": 110
-        }
+        },
+        "image": "cro-ham-gouda.webp"
       },
       {
         "id": "cro-chicken-cheese",
@@ -604,7 +611,8 @@
         },
         "prices": {
           "single": 95
-        }
+        },
+        "image": "cro-chicken-cheese.webp"
       },
       {
         "id": "cro-salami",
@@ -615,7 +623,8 @@
         },
         "prices": {
           "single": 110
-        }
+        },
+        "image": "cro-salami.webp"
       }
     ],
     "image": "croissant.webp"
@@ -704,7 +713,8 @@
           "en": "BBQ chicken on crisp lettuce with avocado, cucumber and sweet tomatoes, finished with smoky dressing.",
           "th": "ไก่บาร์บีคิว ผักกาดหอมกรอบ อะโวคาโด แตงกวา มะเขือเทศหวาน และน้ำสลัดกลิ่นรมควัน",
           "ru": "Курица BBQ, хрустящий салат, авокадо, огурец, сладкие помидоры и заправка с дымным вкусом."
-        }
+        },
+        "image": "bbq-salad.webp"
       },
       {
         "id": "tuna-salad",
